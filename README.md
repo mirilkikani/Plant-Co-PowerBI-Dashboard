@@ -18,7 +18,7 @@ An interactive Power BI dashboard analyzing sales performance across Plant Co. a
 ```
 Plant-Co-PowerBI-Dashboard/
 │
-├── Performance_Report.pbix          # Power BI report file
+├── Performance Report.pbix          # Power BI report file
 ├── Plant_DTS.xls                    # Source dataset
 ├── Screenshot 2026-06-26 005533.png # Sales view preview
 ├── Screenshot 2026-06-26 005618.png # Quantity view preview
