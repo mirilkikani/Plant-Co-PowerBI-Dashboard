@@ -1,4 +1,9 @@
-# 🌿 Plant Co. Sales Performance Dashboard — Power BI
+
+
+## What went wrong
+
+- **Wrong totals were easy to report.** The full lists hold 1,744 accounts, 1,000 products and 54 countries, but the sales contain only 948 accounts, 915 products and 50 countries. I report the numbers from the sales.
+- **Still weak:** the data runs from January 2022 to April 2024, so 2024 is not a full year and should not be compared directly with full years.# 🌿 Plant Co. Sales Performance Dashboard — Power BI
 > *"Growing Plants. Growing Insights."*
 
 An interactive Power BI dashboard analyzing sales performance across Plant Co. accounts worldwide (2022–2024).
