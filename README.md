@@ -1,4 +1,6 @@
 # 🌿 Plant Co. Sales Performance Dashboard — Power BI
+
+A project by [Miril Kikani](https://www.mirilkikani.com)
 > *"Growing Plants. Growing Insights."*
 
 An interactive Power BI dashboard analyzing sales performance across Plant Co. accounts worldwide (2022–2024).
